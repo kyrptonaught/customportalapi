@@ -11,7 +11,7 @@ import net.kyrptonaught.customportalapi.util.PortalLink;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.Portal;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.Gui;
+import net.minecraft.client.gui.Hud;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.core.BlockPos;
 import net.minecraft.util.ARGB;
@@ -24,7 +24,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.ModifyArg;
 
 @Environment(EnvType.CLIENT)
-@Mixin(Gui.class)
+@Mixin(Hud.class)
 public class GuiMixin {
 
     @Shadow

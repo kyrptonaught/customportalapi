@@ -102,7 +102,7 @@ public class CustomPortalsMod implements ModInitializer {
                         .strength(-1.0f)
                         .sound(SoundType.GLASS)
                         .lightLevel(state -> 11)
-                        .pushReaction(PushReaction.BLOCK)
+                        .pushReaction(PushReaction.IMMOVEABLE)
         );
 
     }
